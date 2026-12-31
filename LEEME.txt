@@ -1,0 +1,16 @@
+VST AUTOTUNES - codigo fuente (todavia no es un .vst3 compilado)
+
+OPCION A, compilar en internet con GitHub:
+1. Crea un repositorio y sube TODO el contenido de esta carpeta, incluida la carpeta oculta .github
+2. Pestana Actions > Compilar VST3 > Run workflow
+3. Descarga el archivo "VST-Autotunes-Windows"
+
+OPCION B, en tu PC (Visual Studio 2022 con C++, CMake y Git):
+  cmake -B build -A x64
+  cmake --build build --config Release
+
+Instalar: copia la carpeta "VST Autotunes.vst3" a C:\Program Files\Common Files\VST3
+
+Funcionan: perillas RETRACT (velocidad) y CORRECTION (arrastrar arriba/abajo),
+tonalidad y escala (clic), DRY, WET, MIX, BYPASS y encendido.
+El resto de la imagen es decorativo.
